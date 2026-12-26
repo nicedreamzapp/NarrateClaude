@@ -18,6 +18,28 @@
   </p>
 </p>
 
+## 🎙️ What we actually settled on: press, talk, get your answer
+
+**Honest update, December 2026.** We built the always-listening version, and it works. After living with it, this is what we like most, and it isn't magic. It's the dictation already built into your computer:
+
+| Your computer | Press this to talk |
+|---|---|
+| 🍎 **Mac** | **Control, Control** (tap it twice) |
+| 🪟 **Windows** | **Windows key + H** |
+
+1. Click into the box where you type to Claude.
+2. Press the shortcut and talk.
+3. Press it again to turn the mic off, then hit Enter.
+4. Go do something else. Read the answer when it's ready, or have the [`speak-on-stop`](dictation/bin/speak-on-stop) hook read it to you.
+
+**Why not always listening?** It gets frustrating when your AI hears everything going on in the room. We tried filters for whose voice it is and whether a line was meant for the computer. They help, but your own voice talking to your family still sounds like you. An on/off switch solves it: when you turn the mic on, you're talking to the AI. When it's off, you're not.
+
+**What we want next:** an earpiece with a mic button. The answer gets read into your ear when it's ready. When you want to say something back, you press the button, talk, and press it again, and that's your next prompt, the same as if you had typed it into the box. The rest of the time the mic is off, and you're not stuck sitting at a computer. We haven't built that yet. If you have, [tell us about it](https://github.com/nicedreamzapp/NarrateClaude/issues).
+
+*Mac: turn it on once in System Settings → Keyboard → Dictation, and set the shortcut to Control twice. It also turns itself off after 30 seconds of silence. Privacy: these are Apple's and Microsoft's own tools, not ours. Windows voice typing sends your speech to Microsoft's online service. The hands-free loop below does its listening on your own machine.*
+
+**Everything below is the hands-free version.** It's still here, and it still works if you want a mic that's always on.
+
 <a id="what"></a>
 <picture><source media="(max-width: 610px), (min-width: 768px) and (max-width: 895px)" srcset="https://raw.githubusercontent.com/nicedreamzapp/NarrateClaude/199733aa09966e26fff5afdd4e0a3b035d56d144/assets/readme/s01-banner-m.svg"><source media="(max-width: 1149px)" srcset="https://raw.githubusercontent.com/nicedreamzapp/NarrateClaude/199733aa09966e26fff5afdd4e0a3b035d56d144/assets/readme/s01-banner-mid.svg"><img src="https://raw.githubusercontent.com/nicedreamzapp/NarrateClaude/199733aa09966e26fff5afdd4e0a3b035d56d144/assets/readme/s01-banner.svg" width="100%" alt="01. What it is and what I built. A hands-free voice loop for Claude Code on macOS"></picture>
 <picture><source media="(max-width: 610px), (min-width: 768px) and (max-width: 895px)" srcset="https://raw.githubusercontent.com/nicedreamzapp/NarrateClaude/199733aa09966e26fff5afdd4e0a3b035d56d144/assets/readme/s01-r1-m.svg"><source media="(max-width: 1149px)" srcset="https://raw.githubusercontent.com/nicedreamzapp/NarrateClaude/199733aa09966e26fff5afdd4e0a3b035d56d144/assets/readme/s01-r1-mid.svg"><img src="https://raw.githubusercontent.com/nicedreamzapp/NarrateClaude/199733aa09966e26fff5afdd4e0a3b035d56d144/assets/readme/s01-r1.svg" width="100%" alt="Speak. Apple&#x27;s speech engine transcribes on-device. Listen. Replies are spoken back in your own cloned voice. Zero internet. No cloud, works on a plane."></picture>
