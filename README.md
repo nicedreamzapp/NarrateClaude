@@ -34,7 +34,7 @@
 
 **Why not always listening?** It gets frustrating when your AI hears everything going on in the room. We tried filters for whose voice it is and whether a line was meant for the computer. They help, but your own voice talking to your family still sounds like you. An on/off switch solves it: when you turn the mic on, you're talking to the AI. When it's off, you're not.
 
-**What we want next:** a small on/off switch you can wear, so you can talk from across the room and not be stuck sitting at a computer. We haven't built that yet. If you have, [tell us about it](https://github.com/nicedreamzapp/NarrateClaude/issues).
+**What we want next:** an earpiece with a mic button. The answer gets read into your ear when it's ready. When you want to say something back, you press the button, talk, and press it again, and that's your next prompt, the same as if you had typed it into the box. The rest of the time the mic is off, and you're not stuck sitting at a computer. We haven't built that yet. If you have, [tell us about it](https://github.com/nicedreamzapp/NarrateClaude/issues).
 
 *Mac: turn it on once in System Settings → Keyboard → Dictation, and set the shortcut to Control twice. It also turns itself off after 30 seconds of silence. Privacy: these are Apple's and Microsoft's own tools, not ours. Windows voice typing sends your speech to Microsoft's online service. The hands-free loop below does its listening on your own machine.*
 
