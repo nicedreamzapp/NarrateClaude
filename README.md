@@ -637,3 +637,6 @@ Builders running, contributing to, or hacking on `NarrateClaude`, `claude-code-l
 
 <img src="https://raw.githubusercontent.com/nicedreamzapp/NarrateClaude/199733aa09966e26fff5afdd4e0a3b035d56d144/assets/readme/s07-rule.svg" width="100%" alt="">
 
+---
+
+**More from me:** [Claude Code Local](https://github.com/nicedreamzapp/claude-code-local), Claude Code on your own computer when your usage runs out · [MLX models on Hugging Face](https://huggingface.co/divinetribe) · [all my projects](https://github.com/nicedreamzapp)
