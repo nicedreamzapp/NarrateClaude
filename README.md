@@ -640,3 +640,15 @@ Builders running, contributing to, or hacking on `NarrateClaude`, `claude-code-l
 ---
 
 **More from me:** [Claude Code Local](https://github.com/nicedreamzapp/claude-code-local), Claude Code on your own computer when your usage runs out · [MLX models on Hugging Face](https://huggingface.co/divinetribe) · [all my projects](https://github.com/nicedreamzapp)
+
+<!-- ND-MORE:START -->
+
+---
+
+### More from Nice Dreamz LLC
+
+This project is one of many open source tools, apps and hardware builds from Nice Dreamz LLC.
+
+**[See every project and app →](https://nicedreamzwholesale.com/software/)** · [This project's page](https://nicedreamzwholesale.com/software/narrateclaude/) · [Local AI models](https://nicedreamzwholesale.com/software/local-ai-models/) · [Work with me](https://nicedreamzwholesale.com/software/work-with-me/) · [claude-code-local](https://github.com/nicedreamzapp/claude-code-local)
+
+<!-- ND-MORE:END -->
